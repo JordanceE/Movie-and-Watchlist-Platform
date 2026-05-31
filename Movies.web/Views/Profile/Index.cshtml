@@ -1,0 +1,107 @@
+﻿@model Movies.Web.ViewModels.ProfileVm
+
+@{
+    ViewData["Title"] = "Profile";
+}
+
+<h2 class="mb-4">Profile</h2>
+
+<h4 class="mb-3">Your Favorites</h4>
+
+@if (Model.FavoriteMovies.Count == 0)
+{
+    <p class="text-muted">No favorite movies yet.</p>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+        @foreach (var m in Model.FavoriteMovies)
+        {
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="@m.PosterUrl" class="card-img-top" alt="poster"
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/500x750?text=poster';" />
+
+                    <div class="card-body">
+                        <h5 class="card-title">@m.Title</h5>
+                        @if (!string.IsNullOrWhiteSpace(m.RatingText))
+                        {
+                            <p class="card-text text-muted">⭐ @m.RatingText</p>
+                        }
+                    </div>
+
+                    <div class="card-footer bg-white border-0">
+                        <a class="btn btn-sm btn-outline-primary"
+                           asp-controller="Movies"
+                           asp-action="Details"
+                           asp-route-id="@m.LocalId"
+                           asp-route-tmdbId="@m.TmdbId">
+                            Details
+                        </a>
+                         <form asp-action="RemoveFavorite" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="LocalId" value="@m.LocalId" />
+                                <button class="btn btn-sm btn-outline-danger" type="submit">
+                                    Remove
+                                </button>
+                            </form>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+
+<hr class="my-5" />
+
+<h4 class="mb-3">Your Watchlist</h4>
+
+@if (Model.WatchlistMovies.Count == 0)
+{
+    <p class="text-muted">No watchlist movies yet.</p>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+        @foreach (var m in Model.WatchlistMovies)
+        {
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <img src="@m.PosterUrl" class="card-img-top" alt="poster"
+                         onerror="this.onerror=null; this.src='https://via.placeholder.com/500x750?text=poster';" />
+
+                    <div class="card-body">
+                        <h5 class="card-title">@m.Title</h5>
+
+                        @if (!string.IsNullOrWhiteSpace(m.WatchStatus))
+                        {
+                            <span class="badge bg-secondary">@m.WatchStatus</span>
+                        }
+
+                        @if (!string.IsNullOrWhiteSpace(m.RatingText))
+                        {
+                            <p class="card-text text-muted mt-2">⭐ @m.RatingText</p>
+                        }
+                    </div>
+
+                    <div class="card-footer bg-white border-0">
+                        <a class="btn btn-sm btn-outline-primary"
+                           asp-controller="Movies"
+                           asp-action="Details"
+                           asp-route-id="@m.LocalId"
+                           asp-route-tmdbId="@m.TmdbId">
+                            Details
+                        </a>
+                          <form asp-action="RemoveWatchlist" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="LocalId" value="@m.LocalId" />
+                                <button class="btn btn-sm btn-outline-danger" type="submit">
+                                    Remove
+                                </button>
+                            </form>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

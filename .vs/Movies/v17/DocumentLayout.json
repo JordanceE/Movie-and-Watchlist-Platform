@@ -1,0 +1,513 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jorda\\source\\repos\\Movies\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|solutionrelative:movies.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{055EB800-2B00-4F71-9375-A8D829484403}|Service\\Movies.Service.csproj|c:\\users\\jorda\\source\\repos\\movies\\service\\interface\\itmdbclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{055EB800-2B00-4F71-9375-A8D829484403}|Service\\Movies.Service.csproj|solutionrelative:service\\interface\\itmdbclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{055EB800-2B00-4F71-9375-A8D829484403}|Service\\Movies.Service.csproj|c:\\users\\jorda\\source\\repos\\movies\\service\\implementation\\tmdbclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{055EB800-2B00-4F71-9375-A8D829484403}|Service\\Movies.Service.csproj|solutionrelative:service\\implementation\\tmdbclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.web\\movies.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|solutionrelative:movies.web\\movies.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\addtowatchlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\addtowatchlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\addfavoritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\addfavoritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\indentity\\moviesidentityuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\indentity\\moviesidentityuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\domainmodels\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\domainmodels\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{055EB800-2B00-4F71-9375-A8D829484403}|Service\\Movies.Service.csproj|c:\\users\\jorda\\source\\repos\\movies\\service\\movies.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{055EB800-2B00-4F71-9375-A8D829484403}|Service\\Movies.Service.csproj|solutionrelative:service\\movies.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|solutionrelative:movies.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\tmdbmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\tmdbmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\tmdbgenreitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\tmdbgenreitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\tmdbmoviedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\tmdbmoviedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\tmdbsearchresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\tmdbsearchresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\tmdbmovieresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\tmdbmovieresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\favoritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\favoritedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\watchlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\watchlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\updatewatchliststatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\updatewatchliststatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\reviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\createreviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\createcustommoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\createcustommoviedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\moviedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\moviedetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\dto\\moviecarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\dto\\moviecarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\domainmodels\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\domainmodels\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\domainmodels\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\domainmodels\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\domainmodels\\moviegenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\domainmodels\\moviegenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\domainmodels\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\domainmodels\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.domain\\domainmodels\\watchlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{922A2002-30E6-4D6A-B20D-81BE23FA5414}|Movies.Domain\\Movies.Domain.csproj|solutionrelative:movies.domain\\domainmodels\\watchlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|solutionrelative:movies.web\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|c:\\users\\jorda\\source\\repos\\movies\\movies.web\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26093B6A-0E7F-4352-BB9F-BD164B005B01}|Movies.web\\Movies.Web.csproj|solutionrelative:movies.web\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TmdbClient.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Service\\Implementation\\TmdbClient.cs",
+              "RelativeDocumentMoniker": "Service\\Implementation\\TmdbClient.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Service\\Implementation\\TmdbClient.cs",
+              "RelativeToolTip": "Service\\Implementation\\TmdbClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:39:28.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITmdbClient.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Service\\Interface\\ITmdbClient.cs",
+              "RelativeDocumentMoniker": "Service\\Interface\\ITmdbClient.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Service\\Interface\\ITmdbClient.cs",
+              "RelativeToolTip": "Service\\Interface\\ITmdbClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T15:29:47.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Program.cs",
+              "RelativeDocumentMoniker": "Movies.web\\Program.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Program.cs",
+              "RelativeToolTip": "Movies.web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:55:32.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MoviesIdentityUser.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\Indentity\\MoviesIdentityUser.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\Indentity\\MoviesIdentityUser.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\Indentity\\MoviesIdentityUser.cs",
+              "RelativeToolTip": "Movies.Domain\\Indentity\\MoviesIdentityUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:50:47.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Favorite.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DomainModels\\Favorite.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Favorite.cs",
+              "RelativeToolTip": "Movies.Domain\\DomainModels\\Favorite.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:34:15.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddFavoriteDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\AddFavoriteDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\AddFavoriteDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\AddFavoriteDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\AddFavoriteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:44:30.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Movies.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Movies.Web.csproj",
+              "RelativeDocumentMoniker": "Movies.web\\Movies.Web.csproj",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Movies.Web.csproj",
+              "RelativeToolTip": "Movies.web\\Movies.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T14:48:10.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\appsettings.json",
+              "RelativeDocumentMoniker": "Movies.web\\appsettings.json",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\appsettings.json",
+              "RelativeToolTip": "Movies.web\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAIAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T14:50:14.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddToWatchlistDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\AddToWatchlistDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\AddToWatchlistDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\AddToWatchlistDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\AddToWatchlistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:43:34.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TmdbMapping.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbMapping.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\TmdbMapping.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbMapping.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\TmdbMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:47:17.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TmdbGenreItem.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbGenreItem.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\TmdbGenreItem.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbGenreItem.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\TmdbGenreItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:50.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Movies.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Service\\Movies.Service.csproj",
+              "RelativeDocumentMoniker": "Service\\Movies.Service.csproj",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Service\\Movies.Service.csproj",
+              "RelativeToolTip": "Service\\Movies.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-29T14:31:22.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TmdbMovieDetails.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbMovieDetails.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\TmdbMovieDetails.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbMovieDetails.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\TmdbMovieDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:34.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TmdbMovieResult.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbMovieResult.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\TmdbMovieResult.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbMovieResult.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\TmdbMovieResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:46:03.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TmdbSearchResponse.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbSearchResponse.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\TmdbSearchResponse.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\TmdbSearchResponse.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\TmdbSearchResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:45:11.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FavoriteDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\FavoriteDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\FavoriteDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\FavoriteDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\FavoriteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:44:48.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WatchlistItemDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\WatchlistItemDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\WatchlistItemDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\WatchlistItemDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\WatchlistItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:44:13.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateWatchlistStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\UpdateWatchlistStatusDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\UpdateWatchlistStatusDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\UpdateWatchlistStatusDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\UpdateWatchlistStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:43:51.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\ReviewDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\ReviewDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\ReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:43:06.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\CreateReviewDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\CreateReviewDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:42:50.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateCustomMovieDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\CreateCustomMovieDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\CreateCustomMovieDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\CreateCustomMovieDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\CreateCustomMovieDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:42:28.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MovieDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\MovieDetailsDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\MovieDetailsDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\MovieDetailsDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\MovieDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:42:05.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MovieCardDto.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\MovieCardDto.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DTO\\MovieCardDto.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DTO\\MovieCardDto.cs",
+              "RelativeToolTip": "Movies.Domain\\DTO\\MovieCardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:41:47.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "WatchListItem.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\WatchListItem.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DomainModels\\WatchListItem.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\WatchListItem.cs",
+              "RelativeToolTip": "Movies.Domain\\DomainModels\\WatchListItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:33:56.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Review.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DomainModels\\Review.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Review.cs",
+              "RelativeToolTip": "Movies.Domain\\DomainModels\\Review.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAawAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:33:33.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MovieGenre.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\MovieGenre.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DomainModels\\MovieGenre.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\MovieGenre.cs",
+              "RelativeToolTip": "Movies.Domain\\DomainModels\\MovieGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:33:01.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Genre.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DomainModels\\Genre.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Genre.cs",
+              "RelativeToolTip": "Movies.Domain\\DomainModels\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:32:42.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Movie.cs",
+              "RelativeDocumentMoniker": "Movies.Domain\\DomainModels\\Movie.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.Domain\\DomainModels\\Movie.cs",
+              "RelativeToolTip": "Movies.Domain\\DomainModels\\Movie.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T14:30:45.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "Movies.web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "Movies.web\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-27T10:56:55.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Movies.web\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\jorda\\source\\repos\\Movies\\Movies.web\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Movies.web\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-27T10:56:23.225Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

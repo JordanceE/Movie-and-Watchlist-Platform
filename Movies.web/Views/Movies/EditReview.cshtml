@@ -1,0 +1,31 @@
+﻿@model Movies.Web.ViewModels.EditReviewVm
+@{
+    ViewData["Title"] = "Edit Review";
+}
+
+<h2>Edit Review</h2>
+
+<form asp-action="EditReview" method="post" class="mt-3">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="ReviewId" />
+    <input type="hidden" asp-for="MovieId" />
+
+    <div class="mb-3">
+        <label class="form-label">Rating (1-10)</label>
+        <select class="form-select" asp-for="Rating">
+            @for (int i = 1; i <= 10; i++)
+            {
+                <option value="@i" selected="@(i == Model.Rating)">@i</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Comment</label>
+        <textarea class="form-control" asp-for="Comment" rows="4"></textarea>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Save</button>
+    <a class="btn btn-secondary" asp-action="Details" asp-route-id="@Model.MovieId">Cancel</a>
+</form>

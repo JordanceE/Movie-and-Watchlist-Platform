@@ -1,0 +1,147 @@
+﻿@model Movies.Web.ViewModels.MovieDetailsVm
+@using System.Security.Claims
+@{
+    var currentUserId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+}
+@{
+    ViewData["Title"] = "Movie Details";
+}
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <img src="@Model.PosterUrl" alt="poster" class="img-fluid rounded shadow-sm" />
+    </div>
+
+    <div class="col-md-8">
+        <h2>@Model.Title</h2>
+
+        @if (!string.IsNullOrWhiteSpace(Model.RatingText))
+        {
+            <p class="text-muted mb-1">⭐ Rating: @Model.RatingText</p>
+        }
+
+        @if (Model.ReleaseDate != null)
+        {
+            <p class="text-muted mb-3">Release date: @Model.ReleaseDate.Value.ToString("yyyy-MM-dd")</p>
+        }
+
+        @if (Model.Genres.Count > 0)
+        {
+            <p>
+                @foreach (var g in Model.Genres)
+                {
+                    <span class="badge bg-secondary me-1">@g</span>
+                }
+            </p>
+        }
+
+        <p>@Model.Overview</p>
+
+        <div class="d-flex gap-2 mt-3">
+            @if (User.Identity?.IsAuthenticated == true)
+            {
+                <a class="btn btn-success"
+                   asp-action="AddToWatchlist"
+                   asp-route-id="@Model.LocalId"
+                   asp-route-tmdbId="@Model.TmdbId">
+                    Add to Watchlist
+                </a>
+
+                <a class="btn btn-warning"
+                   asp-action="AddToFavorite"
+                   asp-route-id="@Model.LocalId"
+                   asp-route-tmdbId="@Model.TmdbId">
+                    Add to Favorite
+                </a>
+            }
+
+            @if (User.IsInRole("Admin") && Model.LocalId != null)
+            {
+                <a class="btn btn-outline-primary" asp-action="Edit" asp-route-id="@Model.LocalId">Edit Movie</a>
+                <a class="btn btn-outline-danger" asp-action="Delete" asp-route-id="@Model.LocalId">Delete Movie</a>
+            }
+        </div>
+    </div>
+</div>
+
+<hr class="my-4" />
+
+<h4>Reviews</h4>
+
+@if (Model.LocalId == null)
+{
+    <p class="text-muted">
+        Reviews are available after the movie exists in the local database.
+    </p>
+}
+else if (Model.Reviews == null || Model.Reviews.Count == 0)
+{
+    <p class="text-muted">No reviews yet.</p>
+}
+else
+{
+    <div class="list-group">
+        @foreach (var r in Model.Reviews)
+        {
+            <div class="list-group-item">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <div class="fw-semibold">
+                            ⭐ @r.Rating / 10
+                           
+                        </div>
+
+                        @if (!string.IsNullOrWhiteSpace(r.Comment))
+                        {
+                            <div class="mt-2">@r.Comment</div>
+                        }
+                    </div>
+
+                    @if (User.Identity?.IsAuthenticated == true &&
+                        (User.IsInRole("Admin") || currentUserId == r.UserId))
+                    {
+                        <div class="d-flex gap-2">
+                            <a class="btn btn-sm btn-outline-primary"
+                               asp-action="EditReview"
+                               asp-route-reviewId="@r.Id">
+                                Edit
+                            </a>
+
+                            <form asp-action="DeleteReview" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="reviewId" value="@r.Id" />
+                                <input type="hidden" name="movieId" value="@Model.LocalId" />
+                                <button class="btn btn-sm btn-outline-danger" type="submit">
+                                    Delete
+                                </button>
+                            </form>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+}
+<form asp-action="AddReview" method="post">
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" asp-for="LocalId" name="LocalMovieId" />
+    <input type="hidden" asp-for="TmdbId" name="TmdbId" />
+
+    <div class="mb-3">
+        <label class="form-label">Rating (1-10)</label>
+        <select class="form-select" name="Rating">
+            @for (int i = 1; i <= 10; i++)
+            {
+                <option value="@i">@i</option>
+            }
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Comment</label>
+        <textarea class="form-control" name="Comment" rows="3"></textarea>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Save Review</button>
+</form>
